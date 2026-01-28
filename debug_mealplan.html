@@ -1,0 +1,1204 @@
+
+
+<!DOCTYPE html>
+
+<html>
+<head><meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>
+	주간식단 &lt; 커뮤니티 &lt; 전남대학교 미디어포탈
+</title><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0,user-scalable=0" /><meta name="apple-mobile-web-app-capable" content="yes" /><meta http-equiv="X-UA-Compatible" content="ie=edge" /><meta name="format-detection" content="telephone=no, address=no, email=no" /><meta id="og_type" property="og:type" content="website" /><meta id="og_title" property="og:title" content="전남대학교 미디어포털 CNUToday" /><meta id="og_description" property="og:description" content="전남대학교 미디어포털 CNUToday" /><meta id="og_image" property="og:image" content="https://cnutoday.jnu.ac.kr/images/layout/logo.jpg" /><meta id="og_url" property="og:url" content="https://cnutoday.jnu.ac.kr" /><link rel="shortcut icon" href="/images/layout/favicon64.ico" /><link rel="stylesheet" href="/css/libs/all.css" /><link rel="stylesheet" href="/css/libs/bootstrap.min.css" /><link rel="stylesheet" href="/css/common.css" /><link rel="stylesheet" href="/css/libs/swiper.css" /><link rel="stylesheet" href="/css/libs/jquery.mCustomScrollbar.css" /><link rel="stylesheet" href="/css/layout.css?v=230601" /><link rel="stylesheet" href="/css/sub.css?v=2" /><link rel="stylesheet" href="/css/sub-content.css?v=250702" />
+    <script src="/js/libs/jquery-3.4.1.min.js"></script>
+    <script src="/js/libs/bootstrap.min.js"></script>
+    <script src="/js/libs/isotope.pkgd.min.js"></script>    
+    <script src="/js/libs/polyfill.min.js"></script>
+    <script src="/js/libs/jquery.mCustomScrollbar.js"></script>
+    <script src="/js/libs/swiper.min.js"></script>
+    <script src="/js/libs/datepicker.js"></script>
+    <script src="/js/ClientValidate.js"></script>
+
+    
+    <script>
+        $(function () {
+            $(".meal table.type1").each(function (index, item) {
+                if ($(this).find(".food_month").length == 0) {
+                    $(this).find("#emptyData").removeClass("d-none");
+                }
+                else {
+                    $(this).find("#emptyData").addClass("d-none");
+                }
+            });
+
+            // 메뉴 숨김 처리
+            $(".meal .menu-container").each(function () {
+                    var isOperating = $(this).attr("data-isoperating"); // data-isoperating 값 가져오기
+                    if (isOperating === "N") { 
+                        $(this).addClass("d-none"); // 숨김 처리
+                    } else {
+                        $(this).removeClass("d-none"); // 표시
+                    }
+                });
+
+        });
+    </script>
+</head>
+<body>
+    <main class="main" id="main">
+        <div class="skip-menu">
+            <a href="#conetnts">본문 바로가기</a>
+            <a href="#nav">주 메뉴 바로가기</a>
+        </div>
+        
+<header class="pc">
+    <div class="msc">
+        <div class="dim-mobile"></div>
+        <nav id="nav">
+            <div class="inner header-top">
+                <h1 class="logo"><a href="/IndexMain.aspx"><span class="blind">전남대학교 미디어포털</span></a></h1>
+                <div class="util-menu loginbox">
+                    <div class="inner">
+                        
+                        <a href="https://portal.jnu.ac.kr/Common/Login/Login.aspx?rdUrl=https%3a%2f%2ftoday.jnu.ac.kr%2fprogram%2fmealplan.aspx" class="btn-login">
+                            <img src="/images/layout/login.svg" alt="" />로그인</a>
+                        
+                        <a href="https://www.jnu.ac.kr/" target="_blank" class="btn-jnu">전남대학교</a>
+                        <a href="https://portal.jnu.ac.kr/" target="_blank" class="btn-portal">전남대포털</a>
+                        <div class="btn-search">
+                            <a href="javascript:;">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </a>
+                        </div>
+                        <div class="search-area">
+                            <div class="search-box">
+                                <form action="https://search.jnu.ac.kr/search.jsp" method="post" name="searchForm" target="_blank" id="searchForm">
+                                    <label for="">
+                                        <input type="hidden" name="collection" value="news">
+                                        <input type="hidden" name="sort" value="DATE">
+                                        <input type="text" id="keyword" name="query" placeholder="검색어를 입력해주세요.">
+                                    </label>
+                                  <button type="button" id="btnSearch" aria-label="검색" onclick="goSearch();">
+                                    <i class="fa-solid fa-magnifying-glass"></i>
+                                  </button>
+                                </form>
+                            </div>
+                            <button class="close"><i class="fa-solid fa-xmark"></i></button>
+                            <div class="search-bg"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="header-menu">
+                <span class="progress-line"><span class="active"></span></span>
+                <div class="inner">
+                    <a href="#none" class="btn-menu"><ul><li></li><li></li><li></li></ul><span class="blind">전체메뉴</span></a>
+                    <ul class="nav-list">
+                        <li class="dep1"><a href="/Program/NewsMain.aspx">전남대뉴스</a><ul class="dep2"><li class=""><a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=146">주요뉴스</a></li><li class=""><a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=147">연구소식</a></li><li class=""><a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=174">기관·학과소식</a></li><li class=""><a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=148">인물동정</a></li><li class=""><a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=150">기사제공</a></li></ul></li><li class="dep1"><a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=343&cate=1562">CNU갤러리</a><ul class="dep2"><li class=""><a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=343&cate=1562">캠퍼스 풍경</a></li><li class=""><a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=343&cate=1561">행사 스케치</a></li><li class=""><a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=275">공모전 수상작</a></li></ul></li><li class="dep1"><a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=163">문화</a><ul class="dep2"><li class=""><a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=163">문화·공연 소식</a></li><li class=""><a href="/forums">용봉포럼</a></li></ul></li><li class="dep1"><a href="/LiveBroardCast.aspx">영상</a><ul class="dep2"><li class=""><a href="/LiveBroardCast.aspx">생중계</a></li><li class=""><a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=164">영상자료</a></li><li class=""><a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=165">홍보동영상</a></li></ul></li><li class="dep1"><a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=342">커뮤니티</a><ul class="dep2"><li class=""><a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=342">공지사항</a></li><li class=""><a href="/Program/MealPlan.aspx">주간식단</a></li><li class=""><a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=452">CNU SNS</a></li><li class=""><a href="/Program/ApplyAward.aspx">이달의전남대인 추천</a></li></ul></li><li class="dep1"><a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=291">e-CNU</a><ul class="dep2"><li class=""><a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=291">홍보책자</a></li><li class=""><a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=359">달력</a></li><li class=""><a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=173">뉴스레터</a></li><li class=""><a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=169">소식지</a></li></ul></li>
+                    </ul>
+                    
+                    <div class="sns-wrap">
+                        <a href="https://www.instagram.com/chonnam_univ/" target="_blank">
+                            <img src="/images/layout/sns-insta.png" alt="인스타그램" /></a>
+                        <a href="https://www.facebook.com/ChonnamUniv/" target="_blank">
+                            <img src="/images/layout/sns-facebook.png" alt="페이스북" /></a>
+                        <a href="https://twitter.com/yesCNU" target="_blank">
+                            <img src="/images/layout/sns-twitter.png" alt="트위터" /></a>
+                        <a href="https://blog.naver.com/yeschonnam" target="_blank">
+                            <img src="/images/layout/sns-blog.png" alt="블로그" /></a>
+                        <a href="https://www.youtube.com/user/yesCNU" target="_blank">
+                            <img src="/images/layout/sns-youtube.png" alt="유튜브" /></a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <button class="btn-mobile-close"><span class="blind">메뉴 닫기</span></button>
+    </div>
+    <div class="mo-header">
+        <h1 class="logo"><a href="/IndexMain.aspx"><span class="blind">전남대학교 미디어포털</span></a></h1>
+        <div class="mobile-right-area">
+            
+            <!-- NOTE: 현재 디자인상으로는 모바일에서 공간이 없어 검색 페이지로 링크이동이 필요할 것 같습니다.. -->
+            <button class="btn-mobile-search">
+                <span class="blind">검색</span>
+            </button>
+            <button class="btn-mobile-menu">
+              <span class="bar"></span>
+              <span class="bar"></span>
+              <span class="bar"></span>
+              <span class="blind">전체메뉴</span>
+            </button>
+        </div>
+    </div>
+</header>
+
+        <div class="contents">
+            <div class="to_top">
+                <a href="javascript:;" id="to_top">
+                    <i class="fa-solid fa-arrow-up"></i>
+                </a>
+            </div>
+            <div class="inner">
+                <article id="print-wrap">
+                    <div id="subTitle" class="sub-title">
+                        <div class="left">
+                            <h2>
+                                주간식단</h2>
+                            <ul class="sub-nav">
+                                <li class="home"><a href="/IndexMain.aspx"><i class="fa-solid fa-house"></i></a></li>
+                                <li><a href='/WebApp/web/HOM/COM/Board/board.aspx?boardID=342' >커뮤니티</a></li><li><a href='/Program/MealPlan.aspx' >주간식단</a></li>
+                            </ul>
+                        </div>
+                        <div class="right">
+                            <div class="ico-btn">
+                                <span class="ico-text">
+                                    <a href="javascript:zoomIn();">+</a>
+                                    <a href="javascript:zoomOut();">-</a>
+                                </span>
+                                <a class="ico-share" href="javascript:;">
+                                    <span class="blind">공유</span>
+                                </a>
+                                <a class="ico-print" href="javascript:_ContentPrint('print-wrap','1600','900','no','no','');">
+                                    <span class="blind">인쇄</span>
+                                </a>
+                            </div>
+                            <div class="sns-box" style="display: none;">
+                                <div class="sns-content">
+                                    <span class="sns-title">공유하기</span>
+                                    <ul class="sns-icon-box">
+                                        <li><a href="#" data-type="facebook" class="sns01-icon sns_link"></a></li>
+                                        <li><a href="#" data-type="twitter" class="sns02-icon sns_link"></a></li>
+                                        <li><a href="#" data-type="kakaostory" class="sns03-icon sns_link"></a></li>
+                                        <li><a href="#" data-type="band" class="sns04-icon sns_link"></a></li>
+                                        <li><a href="javascript:;" id="kakaotalk" class="sns05-icon"></a></li>
+                                    </ul>
+                                    <a href="javascript:void(0);" class="sns_close"><i class="fa-solid fa-xmark"></i></a>
+                                    <div class="copy_addr">
+                                        <div class="input-group">
+                                            <input type="text" id="copy_adrr_txt" value="" readonly="readonly" class="input-group-text text-left">
+                                            <button class="btn btn-dark" id="copy_addr_btn" onclick="return false;">복사</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sub-content">
+                        <form method="post" action="./MealPlan.aspx" id="form1" enctype="multipart/form-data">
+<div class="aspNetHidden">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="82DB777F" />
+</div>
+                            
+                            
+    
+            <div class="meal">
+        
+            <div class="cont-b">
+                <h5>용봉 - 제1학생마루식당  : 062-530-0340 </h5>
+                
+                <input type="hidden" name="ctl00$ContentPlaceHolder$RptRestaurant$ctl01$hfRestaurantId" id="ContentPlaceHolder_RptRestaurant_hfRestaurantId_0" value="1" />
+                
+                      <div class="menu-container" data-isoperating='N'>
+                        <p class="mar_b10 mar_t30">
+                            
+
+                            한식 : 2,000원
+                            
+                            
+                            
+                            <input type="hidden" name="ctl00$ContentPlaceHolder$RptRestaurant$ctl01$RptRestaurantMenu$ctl00$hfRestaurantMenuId" id="ContentPlaceHolder_RptRestaurant_RptRestaurantMenu_0_hfRestaurantMenuId_0" value="21" />
+                        </p>
+                        
+                                <div class="m-touch-help">
+                                    <table class="type1">
+                                        <colgroup>
+                                            <col width="10%" />
+                                            <col width="10%" />
+
+                                        </colgroup>
+                                        <thead>
+                                            <tr>
+                                                <th>날짜</th>
+                                                <th>메뉴명</th>
+                                                <th>내용</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                            
+                                <tr id="emptyData" class="d-none">
+                                    <td colspan="3">등록된 식단표가 존재하지 않습니다.</td>
+                                </tr>
+                                </tbody>
+                                 </table>
+                                <div class="ico-touch-help"></div>
+                                </div>
+                            
+                      </div>
+                    
+                      <div class="menu-container" data-isoperating='Y'>
+                        <p class="mar_b10 mar_t30">
+                            
+
+                            조식-한식 : 1,000원
+                            
+                            (08:00-09:00)
+                            
+                            <input type="hidden" name="ctl00$ContentPlaceHolder$RptRestaurant$ctl01$RptRestaurantMenu$ctl01$hfRestaurantMenuId" id="ContentPlaceHolder_RptRestaurant_RptRestaurantMenu_0_hfRestaurantMenuId_1" value="7" />
+                        </p>
+                        
+                                <div class="m-touch-help">
+                                    <table class="type1">
+                                        <colgroup>
+                                            <col width="10%" />
+                                            <col width="10%" />
+
+                                        </colgroup>
+                                        <thead>
+                                            <tr>
+                                                <th>날짜</th>
+                                                <th>메뉴명</th>
+                                                <th>내용</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                            
+                                <tr id="emptyData" class="d-none">
+                                    <td colspan="3">등록된 식단표가 존재하지 않습니다.</td>
+                                </tr>
+                                </tbody>
+                                 </table>
+                                <div class="ico-touch-help"></div>
+                                </div>
+                            
+                      </div>
+                    
+                      <div class="menu-container" data-isoperating='Y'>
+                        <p class="mar_b10 mar_t30">
+                            
+
+                            중식-간편식(To Go) 한정수량 : 5,500원
+                            
+                            (11:30-13:30)
+                            
+                            <input type="hidden" name="ctl00$ContentPlaceHolder$RptRestaurant$ctl01$RptRestaurantMenu$ctl02$hfRestaurantMenuId" id="ContentPlaceHolder_RptRestaurant_RptRestaurantMenu_0_hfRestaurantMenuId_2" value="19" />
+                        </p>
+                        
+                                <div class="m-touch-help">
+                                    <table class="type1">
+                                        <colgroup>
+                                            <col width="10%" />
+                                            <col width="10%" />
+
+                                        </colgroup>
+                                        <thead>
+                                            <tr>
+                                                <th>날짜</th>
+                                                <th>메뉴명</th>
+                                                <th>내용</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                            
+                                <tr id="emptyData" class="d-none">
+                                    <td colspan="3">등록된 식단표가 존재하지 않습니다.</td>
+                                </tr>
+                                </tbody>
+                                 </table>
+                                <div class="ico-touch-help"></div>
+                                </div>
+                            
+                      </div>
+                    
+                      <div class="menu-container" data-isoperating='Y'>
+                        <p class="mar_b10 mar_t30">
+                            
+
+                            중식-한식 : 5,500원
+                            
+                            (11:10-13:30)
+                            
+                            <input type="hidden" name="ctl00$ContentPlaceHolder$RptRestaurant$ctl01$RptRestaurantMenu$ctl03$hfRestaurantMenuId" id="ContentPlaceHolder_RptRestaurant_RptRestaurantMenu_0_hfRestaurantMenuId_3" value="8" />
+                        </p>
+                        
+                                <div class="m-touch-help">
+                                    <table class="type1">
+                                        <colgroup>
+                                            <col width="10%" />
+                                            <col width="10%" />
+
+                                        </colgroup>
+                                        <thead>
+                                            <tr>
+                                                <th>날짜</th>
+                                                <th>메뉴명</th>
+                                                <th>내용</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                            
+                                <tr>
+                                    <td class="food_month">01-22 (목)</td>
+                                    <td align="left">한식</td>
+                                    <td align="left">시래기밥&양념장, 김치유부국, 견과류돈육강정, 한식잡채, 닭가슴살샐러드&드레싱, 봄동겉절이, 배추김치</td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="food_month">01-23 (금)</td>
+                                    <td align="left">한식</td>
+                                    <td align="left">흰쌀밥, 어묵무국, 생선까스&소스, 카레라이스, 두부조림, 콩나물비빔야채, 배추김치</td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="food_month">01-26 (월)</td>
+                                    <td align="left">한식</td>
+                                    <td align="left">햄야채볶음밥, 미역국, 김치돼지불고기, 어니언링튀김, 온두부, 얼갈이된장무침, 깍두기</td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="food_month">01-27 (화)</td>
+                                    <td align="left">한식</td>
+                                    <td align="left">흰쌀밥, 두부장국, 치킨까스&소스, 하이라이스, 비빔야채유부면, 건새우무나물, 배추김치</td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="food_month">01-28 (수)</td>
+                                    <td align="left">한식</td>
+                                    <td align="left">흑미밥, 감자계란국, 파채언양식불고기&소스, 비빔마제소바, 멕시칸샐러드, 오이미역무침, 배추김치</td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="food_month">01-29 (목)</td>
+                                    <td align="left">한식</td>
+                                    <td align="left">무채밥&양념장, 시래기된장국, 콩나물제육볶음, 고추장떡볶이, 팥춘권튀김, 미역줄기볶음, 배추김치</td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="food_month">01-30 (금)</td>
+                                    <td align="left">한식</td>
+                                    <td align="left">흰쌀밥, 김치국, 오징어까스&소스, 토마토스파게티, 그린샐러드&드레싱, 숙주나물, 배추김치</td>
+                                </tr>
+                            
+                                <tr id="emptyData" class="d-none">
+                                    <td colspan="3">등록된 식단표가 존재하지 않습니다.</td>
+                                </tr>
+                                </tbody>
+                                 </table>
+                                <div class="ico-touch-help"></div>
+                                </div>
+                            
+                      </div>
+                    
+                      <div class="menu-container" data-isoperating='Y'>
+                        <p class="mar_b10 mar_t30">
+                            
+
+                            중식-일품 : 5,500원
+                            
+                            (11:30-13:30)
+                            
+                            <input type="hidden" name="ctl00$ContentPlaceHolder$RptRestaurant$ctl01$RptRestaurantMenu$ctl04$hfRestaurantMenuId" id="ContentPlaceHolder_RptRestaurant_RptRestaurantMenu_0_hfRestaurantMenuId_4" value="9" />
+                        </p>
+                        
+                                <div class="m-touch-help">
+                                    <table class="type1">
+                                        <colgroup>
+                                            <col width="10%" />
+                                            <col width="10%" />
+
+                                        </colgroup>
+                                        <thead>
+                                            <tr>
+                                                <th>날짜</th>
+                                                <th>메뉴명</th>
+                                                <th>내용</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                            
+                                <tr>
+                                    <td class="food_month">01-22 (목)</td>
+                                    <td align="left">일품</td>
+                                    <td align="left">소불고기야채덮밥, 너비아니구이, 맑은장국, 부추무침, 배추김치, 요구르트</td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="food_month">01-23 (금)</td>
+                                    <td align="left">일품</td>
+                                    <td align="left">김치어묵잔치국수, 함박스테이크, 흰쌀밥, 콩나물무침, 배추김치, 요구르트</td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="food_month">01-26 (월)</td>
+                                    <td align="left">일품</td>
+                                    <td align="left">순두부짬뽕, 탕수육, 흰쌀밥, 단무지, 배추김치, 요구르트</td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="food_month">01-27 (화)</td>
+                                    <td align="left">일품</td>
+                                    <td align="left">뼈없는감자탕&소면사리, 스틱떡갈비, 흰쌀밥, 숙주나물, 배추김치, 요구르트</td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="food_month">01-28 (수)</td>
+                                    <td align="left">일품</td>
+                                    <td align="left">참치야채비빔밥, 미니핫도그, 맑은장국, 부추무침, 배추김치, 요구르트</td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="food_month">01-29 (목)</td>
+                                    <td align="left">일품</td>
+                                    <td align="left">잔치멸치쌀국수, 왕만두, 야채볶음밥, 단무지, 배추김치, 요구르트</td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="food_month">01-30 (금)</td>
+                                    <td align="left">일품</td>
+                                    <td align="left">돈육청국장찌개, 고구마튀김, 흰쌀밥, 숙주나물, 배추김치, 요구르트</td>
+                                </tr>
+                            
+                                <tr id="emptyData" class="d-none">
+                                    <td colspan="3">등록된 식단표가 존재하지 않습니다.</td>
+                                </tr>
+                                </tbody>
+                                 </table>
+                                <div class="ico-touch-help"></div>
+                                </div>
+                            
+                      </div>
+                    
+                      <div class="menu-container" data-isoperating='Y'>
+                        <p class="mar_b10 mar_t30">
+                            
+
+                            석식-한식 : 5,500원
+                            
+                            (17:30-19:00)
+                            
+                            <input type="hidden" name="ctl00$ContentPlaceHolder$RptRestaurant$ctl01$RptRestaurantMenu$ctl05$hfRestaurantMenuId" id="ContentPlaceHolder_RptRestaurant_RptRestaurantMenu_0_hfRestaurantMenuId_5" value="10" />
+                        </p>
+                        
+                                <div class="m-touch-help">
+                                    <table class="type1">
+                                        <colgroup>
+                                            <col width="10%" />
+                                            <col width="10%" />
+
+                                        </colgroup>
+                                        <thead>
+                                            <tr>
+                                                <th>날짜</th>
+                                                <th>메뉴명</th>
+                                                <th>내용</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                            
+                                <tr>
+                                    <td class="food_month">01-22 (목)</td>
+                                    <td align="left">한식</td>
+                                    <td align="left">새우까스, 순대소세지볶음, 봄동시저샐러드, 흰쌀밥, 국, 요구르트, 배추김치</td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="food_month">01-23 (금)</td>
+                                    <td align="left">한식</td>
+                                    <td align="left">고기산적피망볶음, 김치비빔국수, 간장두부조림, 흰쌀밥, 국, 요구르트, 배추김치</td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="food_month">01-26 (월)</td>
+                                    <td align="left">한식</td>
+                                    <td align="left">파채너비아니, 김가루막국수, 봄동겉절이, 흰쌀밥, 국, 요구르트, 배추김치</td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="food_month">01-27 (화)</td>
+                                    <td align="left">한식</td>
+                                    <td align="left">탕수육, 볶음짬뽕면, 오이무침, 흰쌀밥, 국, 요구르트, 배추김치</td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="food_month">01-28 (수)</td>
+                                    <td align="left">한식</td>
+                                    <td align="left">간장돼지불고기, 비빔야채만두, 어묵볶음, 흰쌀밥, 국, 요구르트, 배추김치</td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="food_month">01-29 (목)</td>
+                                    <td align="left">한식</td>
+                                    <td align="left">순살돈까스, 돈육마파두부, 도토리묵무침, 흰쌀밥, 국, 요구르트, 배추김치</td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="food_month">01-30 (금)</td>
+                                    <td align="left">한식</td>
+                                    <td align="left">함박스테이크, 카레우동, 그린샐러드, 흰쌀밥, 국, 요구르트, 배추김치</td>
+                                </tr>
+                            
+                                <tr id="emptyData" class="d-none">
+                                    <td colspan="3">등록된 식단표가 존재하지 않습니다.</td>
+                                </tr>
+                                </tbody>
+                                 </table>
+                                <div class="ico-touch-help"></div>
+                                </div>
+                            
+                      </div>
+                    
+                      <div class="menu-container" data-isoperating='Y'>
+                        <p class="mar_b10 mar_t30">
+                            
+
+                            분식 : 메뉴별 가격 상이
+                            
+                            (14:00-16:00)
+                            
+                            <input type="hidden" name="ctl00$ContentPlaceHolder$RptRestaurant$ctl01$RptRestaurantMenu$ctl06$hfRestaurantMenuId" id="ContentPlaceHolder_RptRestaurant_RptRestaurantMenu_0_hfRestaurantMenuId_6" value="31" />
+                        </p>
+                        
+                                <div class="m-touch-help">
+                                    <table class="type1">
+                                        <colgroup>
+                                            <col width="10%" />
+                                            <col width="10%" />
+
+                                        </colgroup>
+                                        <thead>
+                                            <tr>
+                                                <th>날짜</th>
+                                                <th>메뉴명</th>
+                                                <th>내용</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                            
+                                <tr id="emptyData" class="d-none">
+                                    <td colspan="3">등록된 식단표가 존재하지 않습니다.</td>
+                                </tr>
+                                </tbody>
+                                 </table>
+                                <div class="ico-touch-help"></div>
+                                </div>
+                            
+                      </div>
+                    
+            </div>
+        
+            <div class="cont-b">
+                <h5>용봉 - 햇들마루  : 062-530-0015 </h5>
+                
+                <input type="hidden" name="ctl00$ContentPlaceHolder$RptRestaurant$ctl02$hfRestaurantId" id="ContentPlaceHolder_RptRestaurant_hfRestaurantId_1" value="4" />
+                
+                      <div class="menu-container" data-isoperating='Y'>
+                        <p class="mar_b10 mar_t30">
+                            
+
+                            조식 : 1,000원
+                            
+                            (08:00-09:00)
+                            
+                            <input type="hidden" name="ctl00$ContentPlaceHolder$RptRestaurant$ctl02$RptRestaurantMenu$ctl00$hfRestaurantMenuId" id="ContentPlaceHolder_RptRestaurant_RptRestaurantMenu_1_hfRestaurantMenuId_0" value="22" />
+                        </p>
+                        
+                                <div class="m-touch-help">
+                                    <table class="type1">
+                                        <colgroup>
+                                            <col width="10%" />
+                                            <col width="10%" />
+
+                                        </colgroup>
+                                        <thead>
+                                            <tr>
+                                                <th>날짜</th>
+                                                <th>메뉴명</th>
+                                                <th>내용</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                            
+                                <tr id="emptyData" class="d-none">
+                                    <td colspan="3">등록된 식단표가 존재하지 않습니다.</td>
+                                </tr>
+                                </tbody>
+                                 </table>
+                                <div class="ico-touch-help"></div>
+                                </div>
+                            
+                      </div>
+                    
+                      <div class="menu-container" data-isoperating='Y'>
+                        <p class="mar_b10 mar_t30">
+                            
+
+                            중식 : 5,500원
+                            
+                            (11:30-13:30)
+                            
+                            <input type="hidden" name="ctl00$ContentPlaceHolder$RptRestaurant$ctl02$RptRestaurantMenu$ctl01$hfRestaurantMenuId" id="ContentPlaceHolder_RptRestaurant_RptRestaurantMenu_1_hfRestaurantMenuId_1" value="1" />
+                        </p>
+                        
+                                <div class="m-touch-help">
+                                    <table class="type1">
+                                        <colgroup>
+                                            <col width="10%" />
+                                            <col width="10%" />
+
+                                        </colgroup>
+                                        <thead>
+                                            <tr>
+                                                <th>날짜</th>
+                                                <th>메뉴명</th>
+                                                <th>내용</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                            
+                                <tr>
+                                    <td class="food_month">01-22 (목)</td>
+                                    <td align="left">한식</td>
+                                    <td align="left">백미밥, 건새우아욱국, 제육김치볶음, 연두부&양념장, 계절나물무침, 오이지무침, 배추김치</td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="food_month">01-23 (금)</td>
+                                    <td align="left">한식</td>
+                                    <td align="left">불고기볶음밥, 김치우동(Big), 오징어핫바&케찹, 새송이버섯볶음, 양배추샐러드&흑임자D, 배추김치</td>
+                                </tr>
+                            
+                                <tr id="emptyData" class="d-none">
+                                    <td colspan="3">등록된 식단표가 존재하지 않습니다.</td>
+                                </tr>
+                                </tbody>
+                                 </table>
+                                <div class="ico-touch-help"></div>
+                                </div>
+                            
+                      </div>
+                    
+                      <div class="menu-container" data-isoperating='Y'>
+                        <p class="mar_b10 mar_t30">
+                            
+
+                            석식 : 5,500원
+                            
+                            (17:30-19:00)
+                            
+                            <input type="hidden" name="ctl00$ContentPlaceHolder$RptRestaurant$ctl02$RptRestaurantMenu$ctl02$hfRestaurantMenuId" id="ContentPlaceHolder_RptRestaurant_RptRestaurantMenu_1_hfRestaurantMenuId_2" value="2" />
+                        </p>
+                        
+                                <div class="m-touch-help">
+                                    <table class="type1">
+                                        <colgroup>
+                                            <col width="10%" />
+                                            <col width="10%" />
+
+                                        </colgroup>
+                                        <thead>
+                                            <tr>
+                                                <th>날짜</th>
+                                                <th>메뉴명</th>
+                                                <th>내용</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                            
+                                <tr>
+                                    <td class="food_month">01-22 (목)</td>
+                                    <td align="left">한식</td>
+                                    <td align="left">백미밥, 짬뽕국, 짜장면(Big), 탕수육, 계절나물무침, 요구르트, 깍두기</td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="food_month">01-23 (금)</td>
+                                    <td align="left">한식</td>
+                                    <td align="left">백미밥, 참깨수제비국, 새우까스&타르S, 계란장조림, 미역양파무침, 양념깻잎지, 배추김치</td>
+                                </tr>
+                            
+                                <tr id="emptyData" class="d-none">
+                                    <td colspan="3">등록된 식단표가 존재하지 않습니다.</td>
+                                </tr>
+                                </tbody>
+                                 </table>
+                                <div class="ico-touch-help"></div>
+                                </div>
+                            
+                      </div>
+                    
+            </div>
+        
+            <div class="cont-b">
+                <h5>용봉 - 제2학생마루식당   </h5>
+                
+                <input type="hidden" name="ctl00$ContentPlaceHolder$RptRestaurant$ctl03$hfRestaurantId" id="ContentPlaceHolder_RptRestaurant_hfRestaurantId_2" value="20" />
+                
+                      <div class="menu-container" data-isoperating='Y'>
+                        <p class="mar_b10 mar_t30">
+                            
+
+                            중식 : 5,500원
+                            
+                            (11:30-13:30)
+                            
+                            <input type="hidden" name="ctl00$ContentPlaceHolder$RptRestaurant$ctl03$RptRestaurantMenu$ctl00$hfRestaurantMenuId" id="ContentPlaceHolder_RptRestaurant_RptRestaurantMenu_2_hfRestaurantMenuId_0" value="36" />
+                        </p>
+                        
+                                <div class="m-touch-help">
+                                    <table class="type1">
+                                        <colgroup>
+                                            <col width="10%" />
+                                            <col width="10%" />
+
+                                        </colgroup>
+                                        <thead>
+                                            <tr>
+                                                <th>날짜</th>
+                                                <th>메뉴명</th>
+                                                <th>내용</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                            
+                                <tr id="emptyData" class="d-none">
+                                    <td colspan="3">등록된 식단표가 존재하지 않습니다.</td>
+                                </tr>
+                                </tbody>
+                                 </table>
+                                <div class="ico-touch-help"></div>
+                                </div>
+                            
+                      </div>
+                    
+            </div>
+        
+            <div class="cont-b">
+                <h5>학동 - 명학회관   </h5>
+                
+                <input type="hidden" name="ctl00$ContentPlaceHolder$RptRestaurant$ctl04$hfRestaurantId" id="ContentPlaceHolder_RptRestaurant_hfRestaurantId_3" value="21" />
+                
+                      <div class="menu-container" data-isoperating='Y'>
+                        <p class="mar_b10 mar_t30">
+                            
+
+                            중식 : 5,500원
+                            
+                            (11:30-13:30)
+                            
+                            <input type="hidden" name="ctl00$ContentPlaceHolder$RptRestaurant$ctl04$RptRestaurantMenu$ctl00$hfRestaurantMenuId" id="ContentPlaceHolder_RptRestaurant_RptRestaurantMenu_3_hfRestaurantMenuId_0" value="37" />
+                        </p>
+                        
+                                <div class="m-touch-help">
+                                    <table class="type1">
+                                        <colgroup>
+                                            <col width="10%" />
+                                            <col width="10%" />
+
+                                        </colgroup>
+                                        <thead>
+                                            <tr>
+                                                <th>날짜</th>
+                                                <th>메뉴명</th>
+                                                <th>내용</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                            
+                                <tr>
+                                    <td class="food_month">01-22 (목)</td>
+                                    <td align="left">한식</td>
+                                    <td align="left">흰쌀밥, 김치유부국, 견과류돈육강정, 한식잡채, 닭가슴살샐러드&드레싱, 봄동겉절이, 배추김치</td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="food_month">01-23 (금)</td>
+                                    <td align="left">한식</td>
+                                    <td align="left">흰쌀밥, 어묵무국, 생선까스&소스, 카레라이스, 두부조림, 콩나물비빔야채, 배추김치</td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="food_month">01-26 (월)</td>
+                                    <td align="left">한식</td>
+                                    <td align="left">흰쌀밥, 미역국, 김치돼지불고기, 어니언링튀김, 온두부, 얼갈이된장무침, 깍두기</td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="food_month">01-27 (화)</td>
+                                    <td align="left">한식</td>
+                                    <td align="left">흰쌀밥, 두부장국, 치킨까스&소스, 하이라이스, 실곤약야채유부무침, 건새우무나물, 배추김치</td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="food_month">01-28 (수)</td>
+                                    <td align="left">한식</td>
+                                    <td align="left">흰쌀밥, 감자계란국, 파채언양식불고기&소스, 마파두부, 멕시칸샐러드, 오이미역무침, 배추김치</td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="food_month">01-29 (목)</td>
+                                    <td align="left">한식</td>
+                                    <td align="left">흰쌀밥, 시래기된장국, 콩나물제육볶음, 고추장떡볶이, 팥춘권튀김, 미역줄기볶음, 배추김치</td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="food_month">01-30 (금)</td>
+                                    <td align="left">한식</td>
+                                    <td align="left">흰쌀밥, 김치국, 오징어까스&소스, 토마토스파게티, 그린샐러드&드레싱, 숙주나물, 배추김치</td>
+                                </tr>
+                            
+                                <tr id="emptyData" class="d-none">
+                                    <td colspan="3">등록된 식단표가 존재하지 않습니다.</td>
+                                </tr>
+                                </tbody>
+                                 </table>
+                                <div class="ico-touch-help"></div>
+                                </div>
+                            
+                      </div>
+                    
+            </div>
+        
+            <div class="cont-b">
+                <h5>여수 - 학생회관  : 061-659-6216 </h5>
+                
+                <input type="hidden" name="ctl00$ContentPlaceHolder$RptRestaurant$ctl05$hfRestaurantId" id="ContentPlaceHolder_RptRestaurant_hfRestaurantId_4" value="8" />
+                
+                      <div class="menu-container" data-isoperating='Y'>
+                        <p class="mar_b10 mar_t30">
+                            
+
+                            조식 : 1,000원
+                            
+                            
+                            
+                            <input type="hidden" name="ctl00$ContentPlaceHolder$RptRestaurant$ctl05$RptRestaurantMenu$ctl00$hfRestaurantMenuId" id="ContentPlaceHolder_RptRestaurant_RptRestaurantMenu_4_hfRestaurantMenuId_0" value="6" />
+                        </p>
+                        
+                                <div class="m-touch-help">
+                                    <table class="type1">
+                                        <colgroup>
+                                            <col width="10%" />
+                                            <col width="10%" />
+
+                                        </colgroup>
+                                        <thead>
+                                            <tr>
+                                                <th>날짜</th>
+                                                <th>메뉴명</th>
+                                                <th>내용</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                            
+                                <tr id="emptyData" class="d-none">
+                                    <td colspan="3">등록된 식단표가 존재하지 않습니다.</td>
+                                </tr>
+                                </tbody>
+                                 </table>
+                                <div class="ico-touch-help"></div>
+                                </div>
+                            
+                      </div>
+                    
+                      <div class="menu-container" data-isoperating='Y'>
+                        <p class="mar_b10 mar_t30">
+                            
+
+                            중식 : 5,000원
+                            
+                            
+                            
+                            <input type="hidden" name="ctl00$ContentPlaceHolder$RptRestaurant$ctl05$RptRestaurantMenu$ctl01$hfRestaurantMenuId" id="ContentPlaceHolder_RptRestaurant_RptRestaurantMenu_4_hfRestaurantMenuId_1" value="14" />
+                        </p>
+                        
+                                <div class="m-touch-help">
+                                    <table class="type1">
+                                        <colgroup>
+                                            <col width="10%" />
+                                            <col width="10%" />
+
+                                        </colgroup>
+                                        <thead>
+                                            <tr>
+                                                <th>날짜</th>
+                                                <th>메뉴명</th>
+                                                <th>내용</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                            
+                                <tr>
+                                    <td class="food_month">01-22 (목)</td>
+                                    <td align="left">백반식</td>
+                                    <td align="left">찰밥, 미역국, 한돈김치두부조림, 고구마고로케, 궁채장아찌, 열무김치, 요쿠르트 </td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="food_month">01-23 (금)</td>
+                                    <td align="left">백반식</td>
+                                    <td align="left">찰밥, 소고기무탕, 갈릭함박스테이크, 봉어묵조림, 양념깻잎무침, 배추김치, 요쿠르트 </td>
+                                </tr>
+                            
+                                <tr id="emptyData" class="d-none">
+                                    <td colspan="3">등록된 식단표가 존재하지 않습니다.</td>
+                                </tr>
+                                </tbody>
+                                 </table>
+                                <div class="ico-touch-help"></div>
+                                </div>
+                            
+                      </div>
+                    
+                      <div class="menu-container" data-isoperating='Y'>
+                        <p class="mar_b10 mar_t30">
+                            
+
+                            석식 : 2,000원
+                            
+                            
+                            
+                            <input type="hidden" name="ctl00$ContentPlaceHolder$RptRestaurant$ctl05$RptRestaurantMenu$ctl02$hfRestaurantMenuId" id="ContentPlaceHolder_RptRestaurant_RptRestaurantMenu_4_hfRestaurantMenuId_2" value="20" />
+                        </p>
+                        
+                                <div class="m-touch-help">
+                                    <table class="type1">
+                                        <colgroup>
+                                            <col width="10%" />
+                                            <col width="10%" />
+
+                                        </colgroup>
+                                        <thead>
+                                            <tr>
+                                                <th>날짜</th>
+                                                <th>메뉴명</th>
+                                                <th>내용</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                            
+                                <tr id="emptyData" class="d-none">
+                                    <td colspan="3">등록된 식단표가 존재하지 않습니다.</td>
+                                </tr>
+                                </tbody>
+                                 </table>
+                                <div class="ico-touch-help"></div>
+                                </div>
+                            
+                      </div>
+                    
+            </div>
+        
+            <div class="cont-b">
+                <h5>화순 - 여미샘   </h5>
+                
+                <input type="hidden" name="ctl00$ContentPlaceHolder$RptRestaurant$ctl06$hfRestaurantId" id="ContentPlaceHolder_RptRestaurant_hfRestaurantId_5" value="17" />
+                
+                      <div class="menu-container" data-isoperating='Y'>
+                        <p class="mar_b10 mar_t30">
+                            
+
+                            조식 : 1,000원
+                            
+                            (07:30-08:30)
+                            
+                            <input type="hidden" name="ctl00$ContentPlaceHolder$RptRestaurant$ctl06$RptRestaurantMenu$ctl00$hfRestaurantMenuId" id="ContentPlaceHolder_RptRestaurant_RptRestaurantMenu_5_hfRestaurantMenuId_0" value="15" />
+                        </p>
+                        
+                                <div class="m-touch-help">
+                                    <table class="type1">
+                                        <colgroup>
+                                            <col width="10%" />
+                                            <col width="10%" />
+
+                                        </colgroup>
+                                        <thead>
+                                            <tr>
+                                                <th>날짜</th>
+                                                <th>메뉴명</th>
+                                                <th>내용</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                            
+                                <tr id="emptyData" class="d-none">
+                                    <td colspan="3">등록된 식단표가 존재하지 않습니다.</td>
+                                </tr>
+                                </tbody>
+                                 </table>
+                                <div class="ico-touch-help"></div>
+                                </div>
+                            
+                      </div>
+                    
+                      <div class="menu-container" data-isoperating='Y'>
+                        <p class="mar_b10 mar_t30">
+                            
+
+                            중식 : 5,500원
+                            
+                            (11:30-13:30)
+                            
+                            <input type="hidden" name="ctl00$ContentPlaceHolder$RptRestaurant$ctl06$RptRestaurantMenu$ctl01$hfRestaurantMenuId" id="ContentPlaceHolder_RptRestaurant_RptRestaurantMenu_5_hfRestaurantMenuId_1" value="17" />
+                        </p>
+                        
+                                <div class="m-touch-help">
+                                    <table class="type1">
+                                        <colgroup>
+                                            <col width="10%" />
+                                            <col width="10%" />
+
+                                        </colgroup>
+                                        <thead>
+                                            <tr>
+                                                <th>날짜</th>
+                                                <th>메뉴명</th>
+                                                <th>내용</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                            
+                                <tr id="emptyData" class="d-none">
+                                    <td colspan="3">등록된 식단표가 존재하지 않습니다.</td>
+                                </tr>
+                                </tbody>
+                                 </table>
+                                <div class="ico-touch-help"></div>
+                                </div>
+                            
+                      </div>
+                    
+                      <div class="menu-container" data-isoperating='Y'>
+                        <p class="mar_b10 mar_t30">
+                            
+
+                            석식 : 5,500원
+                            
+                            (17:30-19:30)
+                            
+                            <input type="hidden" name="ctl00$ContentPlaceHolder$RptRestaurant$ctl06$RptRestaurantMenu$ctl02$hfRestaurantMenuId" id="ContentPlaceHolder_RptRestaurant_RptRestaurantMenu_5_hfRestaurantMenuId_2" value="18" />
+                        </p>
+                        
+                                <div class="m-touch-help">
+                                    <table class="type1">
+                                        <colgroup>
+                                            <col width="10%" />
+                                            <col width="10%" />
+
+                                        </colgroup>
+                                        <thead>
+                                            <tr>
+                                                <th>날짜</th>
+                                                <th>메뉴명</th>
+                                                <th>내용</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                            
+                                <tr id="emptyData" class="d-none">
+                                    <td colspan="3">등록된 식단표가 존재하지 않습니다.</td>
+                                </tr>
+                                </tbody>
+                                 </table>
+                                <div class="ico-touch-help"></div>
+                                </div>
+                            
+                      </div>
+                    
+            </div>
+        
+            </div>
+        
+
+
+                            <input type="hidden" name="ctl00$hdPageCode" id="hdPageCode" value="0502000000" />
+                            <input type="hidden" name="ctl00$hdPageSeq" id="hdPageSeq" value="47" />
+                        </form>
+                    </div>
+                </article>
+                
+<aside class="sticky">
+    <div class="other-news">
+        <article>
+            <a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=146" class="side-title"><h3>최신 뉴스</h3>
+                <!--<span class="ico-more"><img src="/images/layout/btn-more.png" alt="더보기" /></span>-->
+            </a>
+            <ul>
+                <li><a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=174&bbsMode=view&key=5149">전남대 골다공증토탈솔루션선도연구센터, 바이오 기업 2곳 여수 유치 ‘성과’</a></li><li><a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=174&bbsMode=view&key=5148">전남대 골다공증토탈솔루션선도연구센터·㈜바이오머테리얼즈코리아, 산학협력 MOU 체결</a></li><li><a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=174&bbsMode=view&key=5147">전남대, 2025 대학(원)생 인권서포터즈 수료식 개최</a></li><li><a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=174&bbsMode=view&key=5146">전남대, 지역 대학인권센터 실무자 직무역량 강화 워크숍 개최</a></li><li><a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=174&bbsMode=view&key=5145">공학교육혁신센터, 국제 공동 캡스톤으로 글로벌 소재 인재 양성</a></li>             
+            </ul>
+        </article>
+         <article>
+            <button type="button" class="btn-rank-refresh"><h3>많이 본 뉴스</h3><!--<span class="ico"><img src="/images/layout/ico-refresh.png" alt="새로고침" /></span>--></button>
+            <ul class="ellise2">
+                <li><a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=146&bbsMode=view&key=17512"><span>1</span><p>전남대, 전국 대학 최초 ‘AI 캠퍼스 대전환’ 열었다</p></a></li><li><a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=146&bbsMode=view&key=17507"><span>2</span><p>“밥은 굶기지 않겠다”…김성진 대표, 전남대에 2천만 원 기부</p></a></li><li><a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=174&bbsMode=view&key=5106"><span>3</span><p>전남대 학생들, 지역 상권 문제 해결 나서</p></a></li><li><a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=146&bbsMode=view&key=17519"><span>4</span><p>전남대 교수들, 학생 마음건강 지킴이로 나선다</p></a></li><li><a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=147&bbsMode=view&key=1192"><span>5</span><p>전남대, 200억 국가 ‘양자센싱 플래그십’ 주도</p></a></li>
+             </ul>
+         </article>
+    </div>    
+    <ul class="letter-fixed-btn">
+        <li>
+            <a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=173"><i class="fa-regular fa-file-lines"></i> 뉴스레터 구독신청</a>
+        </li>
+        <li>
+            <a href="/Data/tmfiles/cnutoday/news_form.hwp"><i class="fa-regular fa-circle-down"></i> 홍보서식 다운로드</a>
+        </li>
+    </ul>
+</aside>
+            </div>
+        </div>
+        <section class="msc banner-zone">
+            <div class="inner">
+                <div class="left">
+                    <h3>관련배너</h3>
+                    <div class="slide-control">
+                        <div class="swiper-button-prev btn-banner-prev"></div>
+                        <div class="btn-banner-play"></div>
+                        <div class="swiper-button-next btn-banner-next"></div>
+                    </div>
+                </div>
+                <div class="swiper-container banner-slider">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide"><a href="http://fund.jnu.ac.kr" target = "_blank"><img src="/Data/tmfiles/cnutoday/images/banner/Thumb/175.jpg" /></a></div><div class="swiper-slide"><a href="https://admission.jnu.ac.kr/" target = "_blank"><img src="/Data/tmfiles/cnutoday/images/banner/Thumb/176.jpg" /></a></div><div class="swiper-slide"><a href="https://capd.jnu.ac.kr/" target = "_blank"><img src="/Data/tmfiles/cnutoday/images/banner/Thumb/177.jpg" /></a></div><div class="swiper-slide"><a href="http://www.cnumedia.com/" target = "_blank"><img src="/Data/tmfiles/cnutoday/images/banner/Thumb/178.jpg" /></a></div><div class="swiper-slide"><a href="https://portal.jnu.ac.kr" target = "_blank"><img src="/Data/tmfiles/cnutoday/images/banner/Thumb/180.jpg" /></a></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+<footer>
+    <article class="footer-bottom">
+        <div class="inner">
+            <p class="footer-logo"><span class="blind">전남대학교</span></p>
+            <div class="footer-info">
+                <div class="etc-link">
+                    <a class="point ico" href="https://www.jnu.ac.kr/MainGuide/Policy/Protection" target="_blank">개인정보처리방침</a>
+                    <a class="ico" href="https://www.jnu.ac.kr/MainGuide/Rejection/Rejection" target="_blank">이메일무단수집거부</a>
+                    <a href="https://www.jnu.ac.kr/MainIntro/CampusInfo/Way" target="_blank">오시는길</a>
+                    <a href="/WebApp/web/HOM/COM/Board/board.aspx?boardID=150">기사제공</a>
+                </div>
+                <address>
+                    <p>
+                        (61186) 광주광역시 북구 용봉로 77(용봉동) <span>전남대학교 대외협력처 대외협력과</span>
+                        <span>TEL. 062-530-1133 &nbsp;&nbsp; FAX. 062-530-1139 </span>
+                    </p>
+                </address>
+                <p class="copyright">
+                    Copyright© CHONNAM NATIONAL UNIVERSITY. <span>All Rights Reserved</span>
+                </p>
+            </div>
+        </div>
+    </article>
+</footer>
+
+    </main>
+    <script src="/js/common.js?v=2"></script>
+    <script src="https://developers.kakao.com/sdk/js/kakao.js"></script>
+    <script src="/js/sub.js?v=4"></script>
+</body>
+</html>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-70362494-1', 'auto');
+  ga('send', 'pageview');
+</script>
